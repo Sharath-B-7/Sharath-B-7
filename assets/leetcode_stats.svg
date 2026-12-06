@@ -154,7 +154,7 @@
             <div class="stat-box" style="flex: 1; display: flex; flex-direction: column; justify-content: center;">
               <div class="diff-row">
                 <span class="diff-easy">🟢 Easy</span>
-                <span><strong>351</strong> / 978</span>
+                <span><strong>351</strong> / 979</span>
               </div>
               <div class="progress-bar" style="margin-bottom: 10px;">
                 <div class="progress-fill-easy"></div>
@@ -162,7 +162,7 @@
 
               <div class="diff-row">
                 <span class="diff-medium">🟡 Medium</span>
-                <span><strong>242</strong> / 2,158</span>
+                <span><strong>242</strong> / 2,160</span>
               </div>
               <div class="progress-bar" style="margin-bottom: 10px;">
                 <div class="progress-fill-medium"></div>
@@ -170,7 +170,7 @@
 
               <div class="diff-row">
                 <span class="diff-hard">🔴 Hard</span>
-                <span><strong>15</strong> / 997</span>
+                <span><strong>15</strong> / 998</span>
               </div>
               <div class="progress-bar">
                 <div class="progress-fill-hard"></div>
