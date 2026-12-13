@@ -91,8 +91,8 @@
           overflow: hidden;
         }
 
-        .progress-fill-easy { width: 36.5%; background: #2ecc71; height: 100%; }
-        .progress-fill-medium { width: 11.5%; background: #f1c40f; height: 100%; }
+        .progress-fill-easy { width: 36.7%; background: #2ecc71; height: 100%; }
+        .progress-fill-medium { width: 11.6%; background: #f1c40f; height: 100%; }
         .progress-fill-hard { width: 1.5%; background: #e74c3c; height: 100%; }
 
         .total-solved {
@@ -147,14 +147,14 @@
           <!-- Col 1: Solved & Difficulty -->
           <div class="lc-col">
             <div class="total-solved">
-              <div class="total-num">621</div>
+              <div class="total-num">625</div>
               <div class="total-label">Problems Solved</div>
             </div>
 
             <div class="stat-box" style="flex: 1; display: flex; flex-direction: column; justify-content: center;">
               <div class="diff-row">
                 <span class="diff-easy">🟢 Easy</span>
-                <span><strong>357</strong> / 979</span>
+                <span><strong>360</strong> / 980</span>
               </div>
               <div class="progress-bar" style="margin-bottom: 10px;">
                 <div class="progress-fill-easy"></div>
@@ -162,7 +162,7 @@
 
               <div class="diff-row">
                 <span class="diff-medium">🟡 Medium</span>
-                <span><strong>249</strong> / 2,160</span>
+                <span><strong>250</strong> / 2,162</span>
               </div>
               <div class="progress-bar" style="margin-bottom: 10px;">
                 <div class="progress-fill-medium"></div>
@@ -170,7 +170,7 @@
 
               <div class="diff-row">
                 <span class="diff-hard">🔴 Hard</span>
-                <span><strong>15</strong> / 999</span>
+                <span><strong>15</strong> / 1,000</span>
               </div>
               <div class="progress-bar">
                 <div class="progress-fill-hard"></div>
