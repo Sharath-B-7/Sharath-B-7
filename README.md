@@ -112,7 +112,7 @@ With a strong foundation in Data Structures and Algorithms, I continuously hone 
 ## 🧠 LeetCode & Competitive Programming
 
 <p align="center">
-  <img src="./assets/leetcode_stats.svg?v=1797685987" alt="Sharath B LeetCode Statistics" width="100%" />
+  <img src="./assets/leetcode_stats.svg?v=1797702016" alt="Sharath B LeetCode Statistics" width="100%" />
 </p>
 
 <p align="center">
@@ -127,7 +127,7 @@ With a strong foundation in Data Structures and Algorithms, I continuously hone 
 | :--- | :---: | :--- |
 | 🏆 **Global Rank** | **132,481** | Top **7.91%** worldwide |
 | 📈 **Contest Rating** | **1,814** | **54** Contests Attended |
-| 💻 **Total Problems Solved** | **633 / 4,143** | 🟢 **367** Easy \| 🟡 **251** Medium \| 🔴 **15** Hard |
+| 💻 **Total Problems Solved** | **633 / 4,147** | 🟢 **367** Easy \| 🟡 **251** Medium \| 🔴 **15** Hard |
 | 🏅 **Badges** | **3 Badges** | Profile: [@Sharathbcs](https://leetcode.com/u/Sharathbcs/) |
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-db036000-a425-11eb-923f-72364028cd76.gif" width="100%" height="2px" />
